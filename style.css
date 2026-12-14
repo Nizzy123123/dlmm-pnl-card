@@ -1,0 +1,13 @@
+/* Page around the card. The card itself is drawn on the canvas (card.js). */
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; padding: 16px; }
+main { max-width: 550px; margin: 0 auto; }
+form { display: flex; gap: 8px; }
+#sig { flex: 1; min-width: 0; padding: 8px; }
+button { padding: 8px 12px; cursor: pointer; }
+canvas { width: 100%; height: auto; border-radius: 16px; }
+canvas[hidden], #controls[hidden] { display: none; }
+#controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+#controls label { margin-right: auto; }
+#notes { font-size: 14px; opacity: 0.8; }
+footer { margin-top: 24px; font-size: 13px; opacity: 0.7; }

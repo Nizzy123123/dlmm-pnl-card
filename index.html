@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://dlmm.datapi.meteora.ag https://solana-rpc.publicnode.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>DLMM PnL card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <form id="form">
+      <input id="sig" placeholder="Paste the open or close transaction signature" autocomplete="off" spellcheck="false">
+      <button id="make">Make card</button>
+    </form>
+    <p id="status" role="status"></p>
+    <canvas id="card" width="1100" height="1100" hidden></canvas>
+    <ul id="notes"></ul>
+    <div id="controls" hidden>
+      <label><input type="checkbox" id="values"> Show price values</label>
+      <button id="copy" type="button">Copy PNG</button>
+      <button id="png" type="button">Save PNG</button>
+      <button id="replay" type="button">Play replay</button>
+      <button id="video" type="button">Save video</button>
+    </div>
+    <footer>
+      For closed <a href="https://www.meteora.ag/" rel="noopener">Meteora</a> DLMM positions. The card is built in
+      your browser and nothing is saved. Requests go only to Meteora and PublicNode.
+      Powered by Meteora. Not affiliated with Meteora.
+    </footer>
+  </main>
+  <script src="card.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
